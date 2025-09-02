@@ -9,7 +9,7 @@ const app = express();
 const port = 5001;
 
 //CONFIGURAR O EXPRESS PARA  REQUISIÇÕES EM  JSON
-app.user(express.json());
+app.use(express.json());
 
 //HABILITA A COR PARA ACEITAR A REQUISICOES DA APLLICACAO 
 
@@ -18,7 +18,7 @@ app.use(cors());
 //TABELA DE PRECOS 
 
 const precos={
-    bicleta: 0.80,
+    bicicleta: 0.80,
     carro: 0.95,
     drone: 1.20
 }
